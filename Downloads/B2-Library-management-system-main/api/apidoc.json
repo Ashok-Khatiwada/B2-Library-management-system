@@ -1,0 +1,9 @@
+{
+  "name": "Library Management API",
+  "version": "1.0.0",
+  "description": "REST API for managing a book library",
+  "title": "Library API Docs",
+  "url": "http://localhost:8000",
+  "output": "./docs",
+  "input": ["./routes"]
+}
